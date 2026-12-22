@@ -3,7 +3,7 @@ name: Phylogenetics
 topic: Phylogenetics
 maintainer: William Gearty, Brian O'Meara, Jacob Berv, Gustavo A. Ballen, Diniz Ferreira, Hilmar Lapp, Lars Schmitz, Martin R. Smith, Nathan S. Upham, Jonathan A. Nations
 email: willgearty@gmail.com
-version: 2026-09-18
+version: 2026-12-22
 source: https://github.com/cran-task-views/Phylogenetics/
 ---
 
@@ -104,6 +104,7 @@ Packages within the task view fall within one or more of the following task cate
 - `r pkg("TreeDist")` and `r pkg("treespace")` can plot and evaluate low-dimensional mappings of tree sets ("tree spaces").
 - `r pkg("ape")` can compute tree-tree distances and also create a plot showing two trees with links between associated tips.
 - `r pkg("dendextend")` can evaluate multiple measures comparing dendrograms.
+- `r pkg("phylorug")` can be used to compare multiple trees clade by clade against a reference tree and draw a rug plot at each node showing which trees recover the clade and with what support.
 
 
 ### Summary statistics
