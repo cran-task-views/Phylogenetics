@@ -149,6 +149,7 @@ Packages within the task view fall within one or more of the following task cate
 - `r pkg("phytools")` can build trees using MRP supertree estimation and least squares.
 - `r github("helixcn/phylotools")` can build supermatrices for analyses in other software.
 - `r bioc("fastreeR")` can be used to calculate distances, build phylogenetic trees, or perform hierarchical clustering between the samples of a VCF or FASTA file.
+- `r pkg("topo")` computes binary gap and residue topological distances from multiple sequence alignments, clusters sequences via UPGMA and dynamic tree cutting, and builds bootstrapped dendrograms with polytomy collapsing alongside highlighted alignment plots.
 
 
 ### Adding a time dimension
